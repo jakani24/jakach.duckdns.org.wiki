@@ -7,7 +7,8 @@ Diese daten werden später in derselben Datei ("html_for_git/php/login/v3/login.
 Gleichzeitig wird in der Datenbank auch geprüft, ob der Benutzer gebannt ist oder nicht.<br>
 `$sql = "SELECT id, username, password, role, color,banned,banned_reason  FROM users WHERE username = ?";<br>`
 //<br>
-`password_verify($password, $hashed_password);`
+`password_verify($password, $hashed_password);`<br>
+`$$,a`
 //<br>
 if($banned!=1)<br>
 //<br>
