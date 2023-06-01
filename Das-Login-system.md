@@ -8,7 +8,7 @@ Gleichzeitig wird in der Datenbank auch geprüft, ob der Benutzer gebannt ist od
 `$sql = "SELECT id, username, password, role, color,banned,banned_reason  FROM users WHERE username = ?";<br>`
 //<br>
 `password_verify($password, $hashed_password);`<br>
-`$$,a`
+`a`
 //<br>
 if($banned!=1)<br>
 //<br>
