@@ -30,5 +30,25 @@ Wenn das Passwort stimmt, wird der Benutzer je nach rolle zu "admin.php" oder "u
 
 <h3>Autologin:</h3>
 <p>
+Je nachdem, ob der Benutzer beim letzten einloggen das Häckchen bei "keep me logge in" gesetzt hat, kann er autmoatisch eingeloggt werden.<br>
+Hierfür wird er, sobald er eine beliebige Seite besucht als unangemeldet erkannt.<br>
+Dies führt dazu, dass er zur Login Seite weitergeieitet und dort via autologin eingeloggt wird.<br>
+Nur die "Login.php" sowie eine wenige andere Seiten unterstützen autologin.<br>
+Deshalb kann es vorkommen, dass der Benutzer nach einer Session auf die Hauptseite und nicht auf die vorherige Seite geleitet wird.<br>
+Das autologin system befindet sich in "html_for_git/php/login/v3/keepmeloggedin.php".<br>
+Die Funktion heisst "logmein" und gibt je nach status "error1", "error2", "error3" oder bei Erfolg den Benutzernamen des Benutzers zurück und startet die Session.<br>
+
+`$error=logmein($link);`<br>
+`if($error!=="error1" && $error!=="error2")`<br>
+`{`<br>
+`    if($_SESSION["role"]==="admin")`<br>
+`    {`<br>
+`        header("LOCATION: admin.php");`<br>
+`    }`<br>
+`    else if($_SESSION["role"]==="user")`<br>
+`    {`<br>
+`        header("LOCATION: user.php");`<br>
+`    }`<br>
+`}`<br>
 
 </p>
