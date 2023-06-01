@@ -30,7 +30,7 @@ Wenn das Passwort stimmt, wird der Benutzer je nach rolle zu "admin.php" oder "u
 
 <h3>Autologin:</h3>
 <p>
-Je nachdem, ob der Benutzer beim letzten einloggen das Häckchen bei "keep me logge in" gesetzt hat, kann er autmoatisch eingeloggt werden.<br>
+Je nachdem, ob der Benutzer beim letzten einloggen das Häckchen bei "keep me logged in" gesetzt hat, kann er autmoatisch eingeloggt werden.<br>
 Hierfür wird er, sobald er eine beliebige Seite besucht als unangemeldet erkannt.<br>
 Dies führt dazu, dass er zur Login Seite weitergeieitet und dort via autologin eingeloggt wird.<br>
 Nur die "Login.php" sowie eine wenige andere Seiten unterstützen autologin.<br>
