@@ -53,4 +53,5 @@ Die Funktion heisst "logmein" und gibt je nach status "error1", "error2", "error
 
 !!Obwohl im obigen code nicht nach "error3" geprüft wird, funktioniert das system, da die Session nicht gestarttet wurde.<br>
 Dies heisst der User wird wieder nacht "login.php" weitergeleitet.<br>
+Die "$link" Variable wird in "config.php" gesetzt und ist für die konektivität zwischen PHP und mysql zuständig.<br>
 </p>
